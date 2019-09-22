@@ -2,7 +2,7 @@ Q: Is this authorized by Kigen?
 A: I do follow the GPLv3 License and made him know this exists. If you want you can ask yourself > "GitHub":https://github.com/TheKigen / "Steam":https://steamcommunity.com/groups/kigenac#announcements/detail/2110226031712667301
 
 Q: What kind of Cheats does KACR detect?
-A: KACR detects and prevents Hacking Attempts, Aimbots, Speedhacks, Fake Lag, No Recoil and various other Stuff
+A: KACR detects and prevents Hacking Attempts, Aimbots, Wallhacks, Speedhacks, Fake Lag, No Recoil and various other Stuff
 
 Q: When movement Cheats like Scripts will be supported?
 A: Ime working on that, but first i want to ensure all other Components work fine
