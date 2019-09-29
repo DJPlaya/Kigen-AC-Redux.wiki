@@ -9,7 +9,7 @@ Please note:
 
 ### Cvars
 * [Error] Failed getting first ConVar - KACR tried to Scan the Servers CVars but something went wrong - Open up an Issue on GitHub to get this fixed
-* [Warning] ... doesn't have a periodic Timer running and no active Queries - Someone used kacr_cvars_status and this Warning appeaed. KACR normally saves the last Clients Query and the Time, in this Case both dident got saved - Normally this shouldent happen even doe its not critical, if it appears more often you should open up an Issue on GitHub
+* [Warning] ... doesn't have a periodic Timer running and no active Queries - Someone used kacr_cvars_status and this Warning appeared. KACR normally saves the last Clients Query and the Time, in this Case both dident got saved - Normally this shouldnt happen even doe its not critical, if it appears more often you should open up an Issue on GitHub
 
 ### Eyetest
 * [Error] The current Maximum of Entitys is set to 2048, but the Server reported X - The Source Engines hardcoded limited of Entitys is 2048. Strangely the Server has reported that is has more then 2048 Entity Slots available - Normally this should never happen, open up an Issue on GitHub to get this fixed
