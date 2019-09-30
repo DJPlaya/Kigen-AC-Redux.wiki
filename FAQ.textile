@@ -2,7 +2,7 @@
 **A:** I do follow the GPLv3 License and made him know this exists. If you want you can ask yourself > "GitHub":https://github.com/TheKigen / "Steam":https://steamcommunity.com/groups/kigenac#announcements/detail/2110226031712667301
 
 **Q:** Does this protect my Server from the Bad Guys?
-**A:** Yea, it protects you from most Cheaters and Hackers. If KACR ever fails todo so, tell us and well try even harder.
+**A:** Yea, it protects you from most Cheaters and Hackers. If KACR ever fails todo so, tell us and well work even harder.
 
 **Q:** What kind of Cheats does KACR detect?
 **A:** KACR detects and prevents: Hacking Attempts, Aimbots, ESPs, Wallhacks, Speedhacks, Fake Lag, No Recoil, Client sided Mods and various other Stuff
