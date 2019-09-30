@@ -1,8 +1,14 @@
 **Q:** Is this authorized by Kigen?
 **A:** I do follow the GPLv3 License and made him know this exists. If you want you can ask yourself > "GitHub":https://github.com/TheKigen / "Steam":https://steamcommunity.com/groups/kigenac#announcements/detail/2110226031712667301
 
+**Q:** Does this protect my Server from the Bad Guys?
+**A:** Yea, it protects you from most Cheaters and Hackers. If KACR ever fails todo so, tell us and well try even harder.
+
 **Q:** What kind of Cheats does KACR detect?
-**A:** KACR detects and prevents Hacking Attempts, Aimbots, Wallhacks, Speedhacks, Fake Lag, No Recoil and various other Stuff
+**A:** KACR detects and prevents: Hacking Attempts, Aimbots, ESPs, Wallhacks, Speedhacks, Fake Lag, No Recoil, Client sided Mods and various other Stuff
+
+**Q:** What isent supported by KACR?
+**A:** Thats difficult to answer, but i will try to list a few Things: DDOS, Query DOS, Texture- and AI based Aimbots, Some Kinds of Spam, Viruses and similar
 
 **Q:** When movement Cheats like Scripts will be supported?
 **A:** Ime working on that, but first i want to ensure all other Components work fine
