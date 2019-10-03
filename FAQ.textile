@@ -20,5 +20,6 @@
 **A:**About Global Banlists:
 KAC Master - Server down forever
 Easy AC - Easy Anti-Cheat Support 3.10.19: "The Easy Anti-Cheat banlist is not publicly available, with the API in question having been removed around five years ago. There are currently no plans to offer such an API."
+FACEIT - I dont know why, but the Banlist simply wont show up for me: https://www.faceit.com/en/bans
 KACR - Low Priority and Chance of me creating it
 ESEA - Everything fine, will be added in the Future #10
