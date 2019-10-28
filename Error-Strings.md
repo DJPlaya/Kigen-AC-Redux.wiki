@@ -1,7 +1,7 @@
 Please note:
 * You can find most Errors in _Sourcemod/logs/KACR.log_
 * The Log contains much Stuff, all Errors and Warning are marked with Brackets [] before the Error String.
-* An Erros is if an Action got aborted with critical Consequences for Example if an Module dosent work. An Warning is just an Alert that tells you something isent as it supposed to be
+* An Error is when an Action got aborted with critical Consequences for Example if an Module dosent work. An Warning is just an Alert that tells you something isent as it supposed to be
 * The following Error String are listed along with their Source Module, an Explanation how it came to this, and how to possibly solve the Problem
 #
 ### KACR
