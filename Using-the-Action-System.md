@@ -7,23 +7,23 @@
 - When modifying the Action System, you do risk allowing specific types of Cheats or Exploits. Before editing any Settings, you should be sure that you know what you do, use the Wiki for Help.
 - Please note that some events such as Spam Connecting or an invalid Name occur regularly and often happen unintentionally. So do not make harsh Actions for such Events.
 
-### Actions:
-0. - Do nothing
-1. - Ban (SB & SB++)
-2. - Time Ban (SB & SB++) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the future
-4. - Server Ban (banned_ip.cfg or banned_user.cfg)
-8. - Server Time Ban (banned_ip.cfg or banned_user.cfg) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the future
-16. - Kick
-32. - Crash Client (May not work with all Game)
-64. - Report to SB
-128. - Report to Online Admins
-256. - Tell Admins on Steam about the Violation
-1024. - Log to File what happend and what Actions KACR made
+### Actions:</br>
+0 - Do nothing</br>
+1 - Ban (SB & SB++)</br>
+2 - Time Ban (SB & SB++) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the future</br>
+4 - Server Ban (banned_ip.cfg or banned_user.cfg)</br>
+8 - Server Time Ban (banned_ip.cfg or banned_user.cfg) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the future</br>
+16 - Kick</br>
+32 - Crash Client (May not work with all Game)</br>
+64 - Report to SB</br>
+128 - Report to Online Admins</br>
+256 - Tell Admins on Steam about the Violation</br>
+1024 - Log to File what happend and what Actions KACR made</br>
 
-### Will be added later:
-// 512 - Ask an Steam User for Advice
-//// 2048 - Tell about the Violation using SourceIRC
-//// Ask for Advice using the SourceIRC Ticket System???
+### Will be added later:</br>
+// 512 - Ask an Steam User for Advice</br>
+//// 2048 - Tell about the Violation using SourceIRC</br>
+//// Ask for Advice using the SourceIRC Ticket System???</br>
 
 ### Available Triggers atm:
 Trigger ConVar - Module - Default Action - Incompatible Actions - Auto-Blocked - Explanation
