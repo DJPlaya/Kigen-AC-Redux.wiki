@@ -8,7 +8,7 @@ kacr_version | Dont | KACR Plugin Version (do not touch)
 kacr_client_enable | 1/0 | Enable the Client Protection Module
 kacr_client_antirejoin | 1/0 | (CSS/CSGO only) This will prevent people from leaving the game then rejoining to respawn
 kacr_client_nameprotect | 1/0 | This will protect the Server from name Crashes and Hacks
-kacr_client_antispamconnect | 0-120 | Seconds to prevent someone from restablishing a Connection. 0 to disable
+kacr_client_antispamconnect | 0-120 | Seconds to prevent Someone from reestablishing a Connection. This will also set the Time for the Action, Value will be Round down to whole Minutes (0 = Disabled)
 kacr_net_enable | 1/0 | Enable the Network Module
 kacr_cvars_enable | 1/0 | Enable the CVar checking Module
 kacr_rcon_crashprevent | 1/0 | Enable RCON Crash Prevention
