@@ -8,24 +8,26 @@
 - Please note that some events such as Spam Connecting or an invalid Name occur regularly and often happen unintentionally. So do not make harsh Actions for such Events.
 
 ### Actions:
-0 - Do nothing<br>
-1 - Ban (SB & SB++)<br>
+0 - Do nothing  
+1 - Ban (SB & SB++)  
 2 - Time Ban (SB & SB++) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the Future<br>
-4 - Server Ban (banned_ip.cfg or banned_user.cfg)<br>
-8 - Server Time Ban (banned_ip.cfg or banned_user.cfg) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the Future<br>
-16 - Kick<br>
-32 - Crash Client (May not work with all Game)<br>
-64 - Report to SB<br>
-128 - Report to Online Admins<br>
-256 - Tell Admins on Steam about the Violation<br>
-1024 - Log to File what happend and what Actions KACR made<br>
+4 - Server Ban (banned_ip.cfg or banned_user.cfg)  
+8 - Server Time Ban (banned_ip.cfg or banned_user.cfg) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the Future  
+16 - Kick<b  
+32 - Crash Client (May not work with all Game)  
+64 - Report to SB  
+128 - Report to Online Admins  
+256 - Tell Admins on Steam about the Violation  
+1024 - Log to File what happend and what Actions KACR made  
 
 ### Will be added later:
-// 512 - Ask an Steam User for Advice<br>
-//// 2048 - Tell about the Violation using SourceIRC<br>
-//// Ask for Advice using the SourceIRC Ticket System???<br>
+// 512 - Ask an Steam User for Advice  
+//// 2048 - Tell about the Violation using SourceIRC  
+//// Ask for Advice using the SourceIRC Ticket System???  
+//// Tell about the Violation using Discord  
+//// Ask for Advice using the Discord  
 
 ### Available Triggers atm:
-**Trigger ConVar - Module - Default Action - Incompatible Actions - Auto-Blocked - Explanation**<br>
-kacr_client_nameprotect_action - Client - 16+1024 =1040 - 32, 512 - No - Action(s) to take when someone has an invalid Name, Time Bans will be 1 min<br>
-kacr_client_antispamconnect_action - Client - 8+1024 = 1032 - 32, 512 - No - Action(s) to take when someone does Spam Connect, Time Bans will be 1 min<br>
+**Trigger ConVar - Module - Default Action - Incompatible Actions - Auto-Blocked - Explanation**  
+kacr_client_nameprotect_action - Client - 16+1024 =1040 - 32, 512 - No - Action(s) to take when someone has an invalid Name, Time Bans will be 1 min  
+kacr_client_antispamconnect_action - Client - 8+1024 = 1032 - 32, 512 - No - Action(s) to take when someone does Spam Connect, Time Bans will be 1 min  
