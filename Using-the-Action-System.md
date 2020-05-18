@@ -1,4 +1,4 @@
-# Please note that the Action System is still in Development
+# Please note that the Action System is still in Development, use the 'Action-System' Branch for testing
 
 ### Read the following before configuring any Settings:
 - You may ask what an Action is, its what happens after an Cheat or similar got detected, you can choose what will happen. If something bad got detected, this is called an Event, an Event is always followed by an Action.
