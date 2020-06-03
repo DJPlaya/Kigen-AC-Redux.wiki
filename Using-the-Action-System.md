@@ -22,10 +22,16 @@
 
 ### Will be added later:
 // 512 - Ask an Steam User for Advice  
+// Tell about the Violation using a Steam Group Chat  
+// Ask for Advice using a Steam Group Chat  
 //// 2048 - Tell about the Violation using SourceIRC  
 //// Ask for Advice using the SourceIRC Ticket System???  
 //// Tell about the Violation using Discord  
 //// Ask for Advice using the Discord  
+//// Tell about the Violation using Whatsapp  
+//// Ask for Advice using Whatsapp  
+//// Tell about the Violation using Telegram  
+//// Ask for Advice using Telegram  
 
 ### Available Triggers atm:
 **Trigger ConVar - Module - Default Action - Incompatible Actions - Auto-Blocked - Explanation**  
