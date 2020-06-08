@@ -11,8 +11,8 @@
 0 - Do nothing  
 1 - Ban (SB & SB++)  
 2 - Time Ban (SB & SB++) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the Future<br>
-4 - Server Ban (banned_ip.cfg or banned_user.cfg)  
-8 - Server Time Ban (banned_ip.cfg or banned_user.cfg) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the Future  
+4 - Server Ban (banned_user.cfg)  
+8 - Server Time Ban (banned_user.cfg) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the Future  
 16 - Kick  
 32 - Crash Client (May not work with all Game)  
 64 - Report to SB  
