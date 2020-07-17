@@ -14,7 +14,7 @@
 4 - Server Ban (banned_user.cfg)  
 8 - Server Time Ban (banned_user.cfg) // NOTE: At the moment, the Time depends on the Trigger, will be changed in the Future  
 16 - Kick  
-32 - Crash Client (May not work with all Game)  
+32 - Crash Client (Only tested with CSGO)  
 64 - Report to SB  
 128 - Report to Online Admins  
 256 - Tell Admins on Steam about the Violation  
