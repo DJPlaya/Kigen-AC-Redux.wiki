@@ -1,5 +1,5 @@
 **Q:** Is this authorized by Kigen?
-**A:** I do follow the GPLv3 License and made him know this exists. If you want you can ask yourself > "GitHub":https://github.com/TheKigen / "Steam":https://steamcommunity.com/groups/kigenac#announcements/detail/2110226031712667301
+**A:** I do follow the GPLv3 License, he also said that he is fine with it > http://www.kigenac.com/viewtopic.php?p=6607#p6607
 
 **Q:** Does this protect my Server from the Bad Guys?
 **A:** Yea, it protects you from most Cheaters and Hackers. If KACR ever fails todo so, tell us and well work even harder.
